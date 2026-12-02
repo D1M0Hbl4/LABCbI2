@@ -60,7 +60,7 @@
 
 ## Запуск
 
-Нужен Python 3.10+ с библиотеками `pandas`, `numpy`, `matplotlib`, `pyarrow`, `scikit-learn`, `joblib`.
+Нужен Python 3.10+ с библиотеками `pandas`, `numpy`, `matplotlib`, `pyarrow`, `scikit-learn`, `joblib`; для Word-версии дополнительно `python-docx`, для пересборки ноутбука — `nbformat` и `nbclient`.
 
 ```bash
 python scripts/work_05.py      # работа № 5

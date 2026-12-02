@@ -15,7 +15,7 @@
 
 ## Запуск
 
-Нужен Python 3.10+ с `pandas`, `numpy`, `matplotlib`, `pyarrow`, `scikit-learn`, `joblib`.
+Нужен Python 3.10+ с `pandas`, `numpy`, `matplotlib`, `pyarrow`, `scikit-learn`, `joblib` и `python-docx` для сборки Word.
 
 ```bash
 python scripts/work_06.py      # таблицы, рисунки, модель
