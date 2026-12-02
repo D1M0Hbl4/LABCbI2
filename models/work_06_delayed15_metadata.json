@@ -1,0 +1,58 @@
+{
+  "task": "conditional_arrival_delay_ge_15",
+  "target_definition": "1 if ArrDelay >= 15; otherwise 0",
+  "population": "Completed non-diverted flights with known arrival delay; inherits selection rules of works 3 and 4",
+  "prediction_moment": "Before departure, using scheduled information only",
+  "source_file": "flights_2008_delay_analysis.parquet",
+  "model_name": "logistic_regression",
+  "threshold": 0.27,
+  "variant4_threshold": 0.36,
+  "model_selection_metric": "validation_average_precision",
+  "threshold_selection_metric": "validation_f1",
+  "feature_columns": [
+    "Distance",
+    "CRSElapsedTime",
+    "DepartureHourSin",
+    "DepartureHourCos",
+    "UniqueCarrier",
+    "Origin",
+    "Dest",
+    "Month",
+    "DayOfWeek"
+  ],
+  "numeric_features": [
+    "Distance",
+    "CRSElapsedTime",
+    "DepartureHourSin",
+    "DepartureHourCos"
+  ],
+  "categorical_features": [
+    "UniqueCarrier",
+    "Origin",
+    "Dest",
+    "Month",
+    "DayOfWeek"
+  ],
+  "train_period": [
+    "2008-01-01",
+    "2008-08-31"
+  ],
+  "validation_period": [
+    "2008-09-01",
+    "2008-10-31"
+  ],
+  "test_period": [
+    "2008-11-01",
+    "2008-12-31"
+  ],
+  "sample_sizes": {
+    "train": 47072,
+    "validation": 10767,
+    "test": 10578
+  },
+  "random_state": 42,
+  "python_version": "3.14.7",
+  "pandas_version": "3.1.1",
+  "numpy_version": "2.5.5",
+  "sklearn_version": "1.9.1"
+}
