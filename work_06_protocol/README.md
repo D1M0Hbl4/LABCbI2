@@ -4,13 +4,14 @@
 
 ## Состав
 
-- [протокол_работа6_вариант4.md](протокол_работа6_вариант4.md) — 248 строк, 12 событий: от постановки задачи до финальной проверки.
+- [протокол_работа6_вариант4.md](протокол_работа6_вариант4.md) — 305 строк, 15 событий: от постановки задачи до переработки отчёта в Markdown.
+- [reports/work_06_report.md](reports/work_06_report.md) — основной Markdown-отчёт: 10 разделов, 390 строк, 4 рисунка.
+- [reports/work_06_report.docx](reports/work_06_report.docx) — Word-версия: титульный лист, 12 таблиц, 4 рисунка, 542 абзаца.
 - [notebooks/work_06.ipynb](notebooks/work_06.ipynb) — 38 ячеек (16 кода, 22 markdown), выполнен сверху вниз, ошибок 0.
-- [reports/work_06_report.docx](reports/work_06_report.docx) — Word-отчёт: титульный лист, 12 таблиц, 4 рисунка, 542 абзаца.
 - `reports/` — CSV и JSON с метриками, порогами, прогнозами, группами и неизвестными категориями.
 - `figures/` — 4 рисунка: пороги, матрица ошибок, ROC/PR, калибровка.
 - `models/` — сохранённый `Pipeline` и паспорт эксперимента.
-- `scripts/` — `work_06.py` (расчёты), `build_report.py` (сборка Word), `build_notebook.py` (сборка и запуск ноутбука).
+- `scripts/` — `work_06.py` (расчёты), `build_report_md.py` (Markdown), `build_report.py` (Word), `build_notebook.py` (ноутбук).
 - `data/processed/flights_2008_delay_analysis.parquet` — копия аналитической выборки, чтобы папка была самодостаточной.
 
 ## Запуск
@@ -18,8 +19,9 @@
 Нужен Python 3.10+ с `pandas`, `numpy`, `matplotlib`, `pyarrow`, `scikit-learn`, `joblib` и `python-docx` для сборки Word.
 
 ```bash
-python scripts/work_06.py      # таблицы, рисунки, модель
-python scripts/build_report.py # Word-отчёт
+python scripts/work_06.py          # таблицы, рисунки, модель
+python scripts/build_report_md.py  # Markdown-отчёт
+python scripts/build_report.py     # Word-отчёт
 ```
 
 Ноутбук уже выполнен. Для его пересборки нужны `nbformat`, `nbclient` и настроенное ядро Jupyter; в исходном окружении использовалось отдельное ядро `mtp3`, потому что стандартный `venv` ссылался на `multitool-x64.AppImage`.
@@ -32,4 +34,4 @@ python scripts/build_report.py # Word-отчёт
 - Вариант 4: порог 0,36; валидация — 19,61% предупреждений, precision 0,2321, recall 0,3318; тест — 19,16%, precision 0,3330, recall 0,2672.
 - Дополнительно: прямое правило «отобрать 20% самых рискованных» даёт на тесте precision 0,3275 и recall 0,2743; доля предупреждений по месяцам почти постоянна (19,05% и 19,27%), а фактическая доля задержек меняется с 15,12% до 32,48%.
 
-Все числа совпадают с компактной версией в корне репозитория; отличия — в формате сдачи и дополнительных расчётах.
+Все числа совпадают с компактной версией в корне репозитория и с Word-отчётом; Markdown — основной формат этой версии, Word оставлен как вспомогательный.
