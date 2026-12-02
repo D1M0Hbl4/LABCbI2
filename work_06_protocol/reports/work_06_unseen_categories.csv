@@ -1,0 +1,11 @@
+feature,split,unseen_rows,unseen_percent,unseen_values
+UniqueCarrier,validation,0,0.0,
+UniqueCarrier,test,0,0.0,
+Origin,validation,5,0.046438190768087674,"ADK, ITH, LMT, LWB"
+Origin,test,4,0.03781433163168841,"HTS, ITH, RHI"
+Dest,validation,10,0.09287638153617535,"HTS, ITH, LWB, OTH"
+Dest,test,1,0.009453582907922102,ITH
+Month,validation,10767,100.0,"10, 9"
+Month,test,10578,100.0,"11, 12"
+DayOfWeek,validation,0,0.0,
+DayOfWeek,test,0,0.0,

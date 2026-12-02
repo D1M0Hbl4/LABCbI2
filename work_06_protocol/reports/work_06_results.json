@@ -1,0 +1,670 @@
+{
+  "n_source": 68417,
+  "n_model": 68417,
+  "n_positive": 15252,
+  "n_extra_excluded": 0,
+  "positive_share_model_percent": 22.292705029451746,
+  "split_summary": [
+    {
+      "split": "train",
+      "n_available": "47072",
+      "n_used": "47072",
+      "date_min": "2008-01-01",
+      "date_max": "2008-08-31",
+      "positive_percent_available": "23.8974337185588",
+      "positive_percent_used": "23.8974337185588"
+    },
+    {
+      "split": "validation",
+      "n_available": "10767",
+      "n_used": "10767",
+      "date_min": "2008-09-01",
+      "date_max": "2008-10-31",
+      "positive_percent_available": "13.717841552893098",
+      "positive_percent_used": "13.717841552893098"
+    },
+    {
+      "split": "test",
+      "n_available": "10578",
+      "n_used": "10578",
+      "date_min": "2008-11-01",
+      "date_max": "2008-12-31",
+      "positive_percent_available": "23.87975042541123",
+      "positive_percent_used": "23.87975042541123"
+    }
+  ],
+  "missingness": [
+    {
+      "feature": "Distance",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "CRSElapsedTime",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "DepartureHourSin",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "DepartureHourCos",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "UniqueCarrier",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "Origin",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "Dest",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "Month",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    },
+    {
+      "feature": "DayOfWeek",
+      "train_missing_percent": 0.0,
+      "valid_missing_percent": 0.0,
+      "test_missing_percent": 0.0
+    }
+  ],
+  "validation_metrics": [
+    {
+      "model": "dummy_prior",
+      "n": 10767,
+      "positive_percent": 13.717842,
+      "threshold": 0.5,
+      "predicted_positive_percent": 0.0,
+      "accuracy": 0.862822,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.137178,
+      "brier_score": 0.128723
+    },
+    {
+      "model": "logistic_regression",
+      "n": 10767,
+      "positive_percent": 13.717842,
+      "threshold": 0.5,
+      "predicted_positive_percent": 3.389988,
+      "accuracy": 0.852884,
+      "precision": 0.353425,
+      "recall": 0.087339,
+      "f1": 0.140065,
+      "roc_auc": 0.627668,
+      "average_precision": 0.223624,
+      "brier_score": 0.134495
+    },
+    {
+      "model": "decision_tree",
+      "n": 10767,
+      "positive_percent": 13.717842,
+      "threshold": 0.5,
+      "predicted_positive_percent": 0.0,
+      "accuracy": 0.862822,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.591858,
+      "average_precision": 0.184685,
+      "brier_score": 0.127148
+    }
+  ],
+  "best_model_name": "logistic_regression",
+  "selected_threshold_f1": 0.27,
+  "selected_threshold_row": {
+    "threshold": 0.27,
+    "precision": 0.18553459119496854,
+    "recall": 0.5991875423155044,
+    "f1": 0.2833360012806147,
+    "predicted_positive_percent": 44.30203399275564
+  },
+  "variant4": [
+    {
+      "label": "V4 при равенстве выбирается больший порог",
+      "tie_rule": "higher",
+      "threshold": 0.36,
+      "n_candidates": 60,
+      "n_tied_at_max_recall": 1,
+      "valid_predicted_positive_percent": 19.606204142286618,
+      "valid_precision": 0.23211747986736145,
+      "valid_recall": 0.33175355450236965,
+      "valid_f1": 0.2731326644370123
+    },
+    {
+      "label": "V4 при равенстве выбирается меньший порог",
+      "tie_rule": "lower",
+      "threshold": 0.36,
+      "n_candidates": 60,
+      "n_tied_at_max_recall": 1,
+      "valid_predicted_positive_percent": 19.606204142286618,
+      "valid_precision": 0.23211747986736145,
+      "valid_recall": 0.33175355450236965,
+      "valid_f1": 0.2731326644370123
+    }
+  ],
+  "variant4_near_limit": [
+    {
+      "threshold": 0.35,
+      "precision": 0.22307,
+      "recall": 0.356127,
+      "f1": 0.274316,
+      "predicted_positive_percent": 21.900251
+    },
+    {
+      "threshold": 0.36,
+      "precision": 0.232117,
+      "recall": 0.331754,
+      "f1": 0.273133,
+      "predicted_positive_percent": 19.606204
+    },
+    {
+      "threshold": 0.37,
+      "precision": 0.239854,
+      "recall": 0.312119,
+      "f1": 0.271256,
+      "predicted_positive_percent": 17.850841
+    }
+  ],
+  "test_metrics": [
+    {
+      "model_configuration": "dummy_prior_t0.5",
+      "n": 10578,
+      "positive_percent": 23.87975,
+      "threshold": 0.5,
+      "predicted_positive_percent": 0.0,
+      "accuracy": 0.761202,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.238798,
+      "brier_score": 0.181773
+    },
+    {
+      "model_configuration": "logistic_regression_t0.5",
+      "n": 10578,
+      "positive_percent": 23.87975,
+      "threshold": 0.5,
+      "predicted_positive_percent": 3.053507,
+      "accuracy": 0.756003,
+      "precision": 0.414861,
+      "recall": 0.053048,
+      "f1": 0.094068,
+      "roc_auc": 0.595574,
+      "average_precision": 0.309576,
+      "brier_score": 0.181079
+    },
+    {
+      "model_configuration": "logistic_regression_threshold_f1",
+      "n": 10578,
+      "positive_percent": 23.87975,
+      "threshold": 0.27,
+      "predicted_positive_percent": 44.545283,
+      "accuracy": 0.577236,
+      "precision": 0.293506,
+      "recall": 0.547506,
+      "f1": 0.38215,
+      "roc_auc": 0.595574,
+      "average_precision": 0.309576,
+      "brier_score": 0.181079
+    },
+    {
+      "model_configuration": "logistic_regression_threshold_v4_20percent",
+      "n": 10578,
+      "positive_percent": 23.87975,
+      "threshold": 0.36,
+      "predicted_positive_percent": 19.162413,
+      "accuracy": 0.697202,
+      "precision": 0.333004,
+      "recall": 0.267221,
+      "f1": 0.296508,
+      "roc_auc": 0.595574,
+      "average_precision": 0.309576,
+      "brier_score": 0.181079
+    }
+  ],
+  "confusion_matrix_threshold_f1": {
+    "tn": 4723,
+    "fp": 3329,
+    "fn": 1143,
+    "tp": 1383
+  },
+  "confusion_matrix_threshold_v4": {
+    "tn": 6700,
+    "fp": 1352,
+    "fn": 1851,
+    "tp": 675
+  },
+  "test_top20_direct": {
+    "n": 2116,
+    "share_percent": 20.003781433163166,
+    "precision": 0.3275047258979206,
+    "recall": 0.27434679334916867
+  },
+  "calibration": {
+    "observed_fraction": [
+      0.1446124763705104,
+      0.16729678638941398,
+      0.18714555765595464,
+      0.20719016083254493,
+      0.2495274102079395,
+      0.23534971644612476,
+      0.27436140018921473,
+      0.2674858223062382,
+      0.29300567107750475,
+      0.3620037807183365
+    ],
+    "mean_predicted_probability": [
+      0.10170107211911472,
+      0.14852040539007025,
+      0.17958810840990203,
+      0.2080858208057821,
+      0.23832597725331123,
+      0.26927152851443287,
+      0.3001248086715534,
+      0.3351650695740974,
+      0.38481828642649435,
+      0.48258232986158217
+    ]
+  },
+  "test_prevalence": 0.2387975042541123,
+  "group_metrics": [
+    {
+      "group_type": "month",
+      "group_value": "11",
+      "n": 5239,
+      "positive_percent": 15.117389,
+      "threshold": 0.27,
+      "predicted_positive_percent": 43.691544,
+      "accuracy": 0.58599,
+      "precision": 0.199214,
+      "recall": 0.575758,
+      "f1": 0.296008,
+      "roc_auc": 0.617014,
+      "average_precision": 0.228875,
+      "brier_score": 0.14079,
+      "v4_predicted_positive_percent": 19.049437,
+      "v4_precision": 0.240481,
+      "v4_recall": 0.30303
+    },
+    {
+      "group_type": "month",
+      "group_value": "12",
+      "n": 5339,
+      "positive_percent": 32.477992,
+      "threshold": 0.27,
+      "predicted_positive_percent": 45.383031,
+      "accuracy": 0.568646,
+      "precision": 0.382584,
+      "recall": 0.534602,
+      "f1": 0.445995,
+      "roc_auc": 0.585029,
+      "average_precision": 0.392002,
+      "brier_score": 0.220614,
+      "v4_predicted_positive_percent": 19.273272,
+      "v4_precision": 0.422741,
+      "v4_recall": 0.250865
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "AA",
+      "n": 906,
+      "positive_percent": 22.847682,
+      "threshold": 0.27,
+      "predicted_positive_percent": 71.081678,
+      "accuracy": 0.43819,
+      "precision": 0.265528,
+      "recall": 0.826087,
+      "f1": 0.40188,
+      "roc_auc": 0.641023,
+      "average_precision": 0.336947,
+      "brier_score": 0.182683,
+      "v4_predicted_positive_percent": 40.838852,
+      "v4_precision": 0.327027,
+      "v4_recall": 0.584541
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "DL",
+      "n": 712,
+      "positive_percent": 26.544944,
+      "threshold": 0.27,
+      "predicted_positive_percent": 44.241573,
+      "accuracy": 0.553371,
+      "precision": 0.295238,
+      "recall": 0.492063,
+      "f1": 0.369048,
+      "roc_auc": 0.561398,
+      "average_precision": 0.329986,
+      "brier_score": 0.195197,
+      "v4_predicted_positive_percent": 13.904494,
+      "v4_precision": 0.353535,
+      "v4_recall": 0.185185
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "EV",
+      "n": 509,
+      "positive_percent": 31.237721,
+      "threshold": 0.27,
+      "predicted_positive_percent": 46.954813,
+      "accuracy": 0.548134,
+      "precision": 0.351464,
+      "recall": 0.528302,
+      "f1": 0.422111,
+      "roc_auc": 0.571914,
+      "average_precision": 0.352276,
+      "brier_score": 0.216003,
+      "v4_predicted_positive_percent": 18.860511,
+      "v4_precision": 0.385417,
+      "v4_recall": 0.232704
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "MQ",
+      "n": 659,
+      "positive_percent": 26.403642,
+      "threshold": 0.27,
+      "predicted_positive_percent": 56.752656,
+      "accuracy": 0.53566,
+      "precision": 0.323529,
+      "recall": 0.695402,
+      "f1": 0.441606,
+      "roc_auc": 0.617176,
+      "average_precision": 0.372318,
+      "brier_score": 0.189826,
+      "v4_predicted_positive_percent": 29.286798,
+      "v4_precision": 0.367876,
+      "v4_recall": 0.408046
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "OO",
+      "n": 852,
+      "positive_percent": 23.70892,
+      "threshold": 0.27,
+      "predicted_positive_percent": 27.112676,
+      "accuracy": 0.663146,
+      "precision": 0.316017,
+      "recall": 0.361386,
+      "f1": 0.337182,
+      "roc_auc": 0.580053,
+      "average_precision": 0.296045,
+      "brier_score": 0.181486,
+      "v4_predicted_positive_percent": 8.802817,
+      "v4_precision": 0.306667,
+      "v4_recall": 0.113861
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "UA",
+      "n": 620,
+      "positive_percent": 20.0,
+      "threshold": 0.27,
+      "predicted_positive_percent": 66.129032,
+      "accuracy": 0.445161,
+      "precision": 0.231707,
+      "recall": 0.766129,
+      "f1": 0.355805,
+      "roc_auc": 0.613529,
+      "average_precision": 0.315842,
+      "brier_score": 0.175591,
+      "v4_predicted_positive_percent": 40.967742,
+      "v4_precision": 0.275591,
+      "v4_recall": 0.564516
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "US",
+      "n": 710,
+      "positive_percent": 22.535211,
+      "threshold": 0.27,
+      "predicted_positive_percent": 25.774648,
+      "accuracy": 0.677465,
+      "precision": 0.311475,
+      "recall": 0.35625,
+      "f1": 0.332362,
+      "roc_auc": 0.623705,
+      "average_precision": 0.317842,
+      "brier_score": 0.168901,
+      "v4_predicted_positive_percent": 6.901408,
+      "v4_precision": 0.367347,
+      "v4_recall": 0.1125
+    },
+    {
+      "group_type": "carrier",
+      "group_value": "WN",
+      "n": 1900,
+      "positive_percent": 21.473684,
+      "threshold": 0.27,
+      "predicted_positive_percent": 30.421053,
+      "accuracy": 0.671579,
+      "precision": 0.313149,
+      "recall": 0.443627,
+      "f1": 0.36714,
+      "roc_auc": 0.642448,
+      "average_precision": 0.305481,
+      "brier_score": 0.162102,
+      "v4_predicted_positive_percent": 5.947368,
+      "v4_precision": 0.336283,
+      "v4_recall": 0.093137
+    },
+    {
+      "group_type": "origin",
+      "group_value": "ATL",
+      "n": 719,
+      "positive_percent": 31.154381,
+      "threshold": 0.27,
+      "predicted_positive_percent": 58.1363,
+      "accuracy": 0.488178,
+      "precision": 0.327751,
+      "recall": 0.611607,
+      "f1": 0.426791,
+      "roc_auc": 0.536332,
+      "average_precision": 0.349426,
+      "brier_score": 0.217936,
+      "v4_predicted_positive_percent": 21.557719,
+      "v4_precision": 0.387097,
+      "v4_recall": 0.267857
+    },
+    {
+      "group_type": "origin",
+      "group_value": "ORD",
+      "n": 515,
+      "positive_percent": 33.009709,
+      "threshold": 0.27,
+      "predicted_positive_percent": 81.359223,
+      "accuracy": 0.438835,
+      "precision": 0.357995,
+      "recall": 0.882353,
+      "f1": 0.509338,
+      "roc_auc": 0.593367,
+      "average_precision": 0.401819,
+      "brier_score": 0.221212,
+      "v4_predicted_positive_percent": 59.61165,
+      "v4_precision": 0.371336,
+      "v4_recall": 0.670588
+    }
+  ],
+  "unseen_categories": [
+    {
+      "feature": "UniqueCarrier",
+      "split": "validation",
+      "unseen_rows": 0,
+      "unseen_percent": 0.0,
+      "unseen_values": ""
+    },
+    {
+      "feature": "UniqueCarrier",
+      "split": "test",
+      "unseen_rows": 0,
+      "unseen_percent": 0.0,
+      "unseen_values": ""
+    },
+    {
+      "feature": "Origin",
+      "split": "validation",
+      "unseen_rows": 5,
+      "unseen_percent": 0.046438190768087674,
+      "unseen_values": "ADK, ITH, LMT, LWB"
+    },
+    {
+      "feature": "Origin",
+      "split": "test",
+      "unseen_rows": 4,
+      "unseen_percent": 0.03781433163168841,
+      "unseen_values": "HTS, ITH, RHI"
+    },
+    {
+      "feature": "Dest",
+      "split": "validation",
+      "unseen_rows": 10,
+      "unseen_percent": 0.09287638153617535,
+      "unseen_values": "HTS, ITH, LWB, OTH"
+    },
+    {
+      "feature": "Dest",
+      "split": "test",
+      "unseen_rows": 1,
+      "unseen_percent": 0.009453582907922102,
+      "unseen_values": "ITH"
+    },
+    {
+      "feature": "Month",
+      "split": "validation",
+      "unseen_rows": 10767,
+      "unseen_percent": 100.0,
+      "unseen_values": "10, 9"
+    },
+    {
+      "feature": "Month",
+      "split": "test",
+      "unseen_rows": 10578,
+      "unseen_percent": 100.0,
+      "unseen_values": "11, 12"
+    },
+    {
+      "feature": "DayOfWeek",
+      "split": "validation",
+      "unseen_rows": 0,
+      "unseen_percent": 0.0,
+      "unseen_values": ""
+    },
+    {
+      "feature": "DayOfWeek",
+      "split": "test",
+      "unseen_rows": 0,
+      "unseen_percent": 0.0,
+      "unseen_values": ""
+    }
+  ],
+  "metadata": {
+    "task": "conditional_arrival_delay_ge_15",
+    "target_definition": "1 if ArrDelay >= 15; otherwise 0",
+    "population": "Completed non-diverted flights with known arrival delay; inherits selection rules of works 3 and 4",
+    "prediction_moment": "Before departure, using scheduled information only",
+    "source_file": "flights_2008_delay_analysis.parquet",
+    "model_name": "logistic_regression",
+    "threshold": 0.27,
+    "threshold_selection_metric": "validation_f1",
+    "variant4_threshold": 0.36,
+    "variant4_rule": "validation predicted_positive_percent <= 20; max recall; tie-break: higher threshold",
+    "model_selection_metric": "validation_average_precision",
+    "feature_columns": [
+      "Distance",
+      "CRSElapsedTime",
+      "DepartureHourSin",
+      "DepartureHourCos",
+      "UniqueCarrier",
+      "Origin",
+      "Dest",
+      "Month",
+      "DayOfWeek"
+    ],
+    "numeric_features": [
+      "Distance",
+      "CRSElapsedTime",
+      "DepartureHourSin",
+      "DepartureHourCos"
+    ],
+    "categorical_features": [
+      "UniqueCarrier",
+      "Origin",
+      "Dest",
+      "Month",
+      "DayOfWeek"
+    ],
+    "train_period": [
+      "2008-01-01",
+      "2008-08-31"
+    ],
+    "validation_period": [
+      "2008-09-01",
+      "2008-10-31"
+    ],
+    "test_period": [
+      "2008-11-01",
+      "2008-12-31"
+    ],
+    "sample_limits": {
+      "train": 200000,
+      "validation": 100000,
+      "test": 100000
+    },
+    "sample_sizes": {
+      "train": 47072,
+      "validation": 10767,
+      "test": 10578
+    },
+    "random_state": 42,
+    "python_version": "3.14.7",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "sklearn_version": "1.9.1"
+  },
+  "n_coefficients": 623,
+  "versions": {
+    "python": "3.14.7",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1"
+  },
+  "variant4_by_month": [
+    {
+      "MonthNumber": 11,
+      "n": 5239.0,
+      "predicted_positive_percent": 19.0494,
+      "actual_positive_percent": 15.1174
+    },
+    {
+      "MonthNumber": 12,
+      "n": 5339.0,
+      "predicted_positive_percent": 19.2733,
+      "actual_positive_percent": 32.478
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+,train_missing_percent,valid_missing_percent,test_missing_percent
+Distance,0.0,0.0,0.0
+CRSElapsedTime,0.0,0.0,0.0
+DepartureHourSin,0.0,0.0,0.0
+DepartureHourCos,0.0,0.0,0.0
+UniqueCarrier,0.0,0.0,0.0
+Origin,0.0,0.0,0.0
+Dest,0.0,0.0,0.0
+Month,0.0,0.0,0.0
+DayOfWeek,0.0,0.0,0.0
